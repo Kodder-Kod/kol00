@@ -1,5 +1,6 @@
 import { FaFacebookF, FaInstagram, FaYoutube } from 'react-icons/fa';
 import { FaXTwitter } from "react-icons/fa6";
+import { FaLinkedin } from "react-icons/fa";
 
 
 const Footer = () => {
@@ -9,24 +10,24 @@ const Footer = () => {
       items: [
         <a
           key="base-hospital" // Added k
-          href="/allpages/about"
-        
+          href="/about"
+
           className="hover:text-white"
         >
           Base Hospital: 6 km from Chavakali Market, Opp. Sabatia Deputy County Commissioners Office
         </a>,
         <a
           key="kisumu-clinic" // Added k
-          href="/allpages/branches/kisumu"
-        
+          href="/branches/kisumu"
+
           className="hover:text-white"
         >
           Kisumu Clinic: Milimani, Lodwar Road, next to Nightingale Hospital
         </a>,
         <a
           key="eldoret-clinic" // Added k
-          href="/allpages/branches/eldoret"
-        
+          href="/branches/eldoret"
+
           className="hover:text-white"
         >
           Eldoret Clinic: Sagaas Centre, 4th Floor, Nandi Rd (Off Naivas MTRH RD Opp. AIC Fellowship Church)
@@ -46,20 +47,20 @@ const Footer = () => {
         "Get Involved",
         "Careers",
         "Tenders",
-         "Contact Us"
+        "Contact Us"
       ],
       links: [
         "/",
-        "/allpages/about",
-        "/allpages/services",
-        "/allpages/hospitals",
-        "/allpages/media",
-        "/allpages/patients",
-        "/allpages/education",
-        "/allpages/involved",
-        "/allpages/careers",
-        "allpages/tenders",
-        "/allpages/contact"
+        "/about",
+        "/services",
+        "/hospitals",
+        "/media",
+        "/patients",
+        "/education",
+        "/involved",
+        "/careers",
+        "tenders",
+        "/contact"
       ],
     },
     {
@@ -120,6 +121,16 @@ const Footer = () => {
                     <FaXTwitter className="text-2xl" />
                     <span>: Sabatia Eye Hospital</span>
                   </a>
+
+
+                  <a
+                    href="https://www.linkedin.com/company/sabatia-eye-hospital/"
+                    className="text-md text-gray-400 hover:text-white flex items-center space-x-2"
+                  >
+                    <FaLinkedin className="text-2xl" />
+                    <span>: Sabatia Eye Hospital</span>
+                  </a>
+
                   {/* YouTube link */}
                   <a
                     href="https://www.youtube.com/@sabatiaeyehospital8524"
