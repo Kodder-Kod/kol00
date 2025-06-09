@@ -6,7 +6,7 @@ import Image from 'next/image';
 const faq = [
   {
     question: "What are the visiting hours at Sabatia Eye Hospital?",
-    answer: "Our visiting hours are from 8:00 AM to 6:00 PM, Monday to Saturday. We recommend arriving early for consultations, as certain procedures may take longer."
+    answer: "Our visiting hours are morning hours from 8:00 AM to 9:00 AM Lunch hours from 1:00 PM to 2:00 PM evening 5:00 PM to 6:00 PM  , Monday to Saturday. We recommend arriving early for consultations, as certain procedures may take longer."
   },
   {
     question: "How do I book an appointment?",
@@ -50,7 +50,7 @@ const faq = [
   },
   {
     question: "How much do eye consultations cost?",
-    answer: "Consultation fees vary depending on the type of service required. A general eye consultation typically costs between ksh 750/= and ksh 1500/= for a specialst. We also offer packages for routine eye exams and specialized consultations. For exact pricing, please contact our reception desk."
+    answer: "Consultation fees vary depending on the type of service required. A general eye consultation typically costs ksh 750/= in Base Hospital (Sabatia) , ksh 800/= in Kisumu and Eldoret clinics and ksh 1500/= for a specialst. We also offer packages for routine eye exams and specialized consultations. For exact pricing, please contact our reception desk."
   },
   {
     question: "What is the wait time for an appointment?",

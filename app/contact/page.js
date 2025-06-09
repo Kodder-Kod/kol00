@@ -10,7 +10,7 @@ const branches = {
     Base: {
         name: 'Sabatia Eye Hospital - Base Hospital',
         address: '6 km from Chavakali Market, Opp. Sabatia Deputy County Commissioners Office',
-        hours: 'Mon - Fri: 8:00 AM - 4:30 PM | Weekends: Only Emergencies',
+        hours: 'Mon - Fri: 8:00 AM - 4:30 PM | Weekends: 8:00 AM - 2:00 PM | Public Holidays : 8:00 AM - 2:00 PM',
         email: 'sabeyehosp@gmail.com, info@sabatiaeyehospital.org',
         phone: '+254723721316, +254733731013',
         mapUrl:
@@ -21,7 +21,7 @@ const branches = {
     Kisumu: {
         name: 'Sabatia Eye Hospital - Kisumu Clinic',
         address: 'Milimani, Lodwar Road, next to Nightingale Hospital',
-        hours: 'Mon - Fri: 8:00 AM - 4:30 PM | Weekends: Closed',
+        hours: 'Mon - Fri: 9:00 AM - 5:00 PM | Weekends: 9:00 AM - 1:00 PM | Public Holidays : Closed ',
         email: 'sabatia.kisumu@sabatiaeyehospital.org',
         phone: '0776169926',
         mapUrl:
@@ -31,7 +31,7 @@ const branches = {
     Eldoret: {
         name: 'Sabatia Eye Hospital - Eldoret Clinic',
         address: 'Sagaas Centre, 4th Floor, Nandi Rd (Off Naivas MTRH RD Opp. AIC Fellowship Church)',
-        hours: 'Mon - Fri: 8:00 AM - 4:30 PM | Weekends: Closed',
+        hours: 'Mon - Fri: 9:00 AM - 5:00 PM | Weekends: 9:00 AM - 1:00 PM | Public Holidays : Closed',
         email: 'eldoret@sabatiaeyehospital.org',
         phone: '0707650804',
         mapUrl:

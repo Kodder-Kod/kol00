@@ -57,7 +57,7 @@ const branches = {
     Kisumu: {
         name: 'Sabatia Eye Hospital - Kisumu Clinic',
         address: 'Milimani, Lodwar Road, next to Nightingale Hospital',
-        hours: 'Mon - Fri: 8:00 AM - 4:30 PM | Weekends: Closed',
+        hours: 'Mon - Fri: 9:00 AM - 5:00 PM | Weekends: 9:00 AM - 1:00 PM | Public Holidays: Closed',
         email: 'sabatia.kisumu@sabatiaeyehospital.org',
         phone: '0776169926',
         mapUrl:

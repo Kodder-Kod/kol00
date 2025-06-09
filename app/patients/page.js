@@ -25,8 +25,9 @@ const branches = [
 
     {
         name: "Eldoret Clinic",
-        hours: [{ day: "Monday to Friday", time: "8:00 AM - 4:30 PM" },
-        { day: "Weekends", time: "Closed" },
+        hours: [{ day: "Monday to Friday", time: "9:00 AM - 5:00 PM" },
+        { day: "Weekends", time: "9:00 AM - 1:00 AM" },
+        { day: "Public Holidays ", time: "Closed" },
         ],
         contact: {
             phone: ["0707650804"],
@@ -37,7 +38,8 @@ const branches = [
         name: "Base Hospital - Sabatia ",
         hours: [
             { day: "Monday to Friday", time: "8:00 AM - 4:30 PM" },
-            { day: "Weekends", time: "Only Emergencies" },
+            { day: "Weekends", time: "8:00 AM - 2:00 PM " },
+            { day: "Public Holidays ", time: "8:00 AM - 4:30 PM" },
         ],
         contact: {
             phone: ["+254723721316", "+254733731013"],
@@ -47,8 +49,9 @@ const branches = [
     {
         name: "Kisumu Clinic",
         hours: [
-            { day: "Monday to Friday", time: "8:00 AM - 4:30 PM" },
-            { day: "Weekends", time: "Closed" },
+            { day: "Monday to Friday", time: "9:00 AM - 5:00 PM" },
+            { day: "Weekends", time: "9:00 AM - 1:00 PM" },
+            { day: "Public Holidays", time: "Closed" },
         ],
         contact: {
             phone: ["0776169926"],
