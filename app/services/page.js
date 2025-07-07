@@ -49,7 +49,7 @@ const Services = () => {
         {
             title: "Eye Health Training",
             description: "Educating communities and professionals on eye care, prevention, and early detection of eye diseases.",
-            image: "/website/students_others_2.JPG",
+            image: "/website/training_2.JPG",
             link: "#",
         },
         {

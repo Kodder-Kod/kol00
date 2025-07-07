@@ -9,39 +9,39 @@ const people = [
     {
         name: "Alfred M. Lulu",
         position: "Chairman to the board",
-        image:"/board/Chairman.jpg",
+        image: "/board/Chairman.jpg",
     },
     {
         name: "Lion R.P Sembi",
         position: "Chair BFC",
-        image:"/website/bog.JPG",
+        image: "/website/bog.JPG",
     },
     {
         name: "Priscilla Muhonja",
         position: "Member",
-        image:"/board/Priscilla_Muhonja.jpg",
+        image: "/board/Priscilla_Muhonja.jpg",
     },
 
     {
         name: "Florence Mbaya",
         position: "Member",
-        image:"/board/Florence_Mbaya.jpg",
+        image: "/board/Florence_Mbaya.jpg",
     },
     {
         name: "Wycliffe Were",
         position: "Secretary to the Board",
-        image:"/website/ceo_admin_2.JPG",
+        image: "/website/ceo_admin_2.JPG",
     },
     {
         name: "Lion Mehta Ramesh",
         position: "Member",
-        image:"/board/Lion_mehta_ramesh.jpg",
+        image: "/board/Lion_mehta_ramesh.jpg",
     },
 
     {
         name: "Lion C.S Haier",
         position: "Member",
-        image:"/board/lion.jpg",
+        image: "/board/lion.jpg",
     },
 
 
@@ -58,12 +58,19 @@ const Board = () => {
 
                 <div className="absolute inset-0 h-[60%] w-full">
                     <Image
-                        src="/hero/board.JPG"
+                        src="/hero/board_wall.JPG"
                         alt="board"
                         width={1920}
                         height={1080}
                         loading="lazy"
                         className="w-full h-full object-cover object-[center_50%]"
+                    />
+
+                    <div
+                        className="absolute inset-0 z-0"
+                        style={{
+                            background: 'linear-gradient(to right, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0) 50%)',
+                        }}
                     />
                 </div>
 
@@ -74,7 +81,7 @@ const Board = () => {
                     <div className="relative h-full flex items-center justify-start md:px-30">
                         {/* Centered Content */}
                         <div className="z-10 text-left text-white px-4">
-                            <h1 className="text-3xl md:text-5xl font-extrabold text-shadow-lg ">Board of Members</h1> {/* Added text shadow */}
+                            <h1 className="text-3xl md:text-5xl font-extrabold text-shadow-lg ">Board Members</h1> {/* Added text shadow */}
                         </div>
                     </div>
                 </div>
@@ -102,7 +109,7 @@ const Board = () => {
                                 className="object-fill"
                             />
 
-                        
+
                             <div className="absolute bottom-0 left-0 w-full text-white p-4 bg-gradient-to-t from-black to-transparent">
                                 <h3 className="text-lg md:text-xl font-bold">{person.name}</h3>
                                 <p className="text-md font-medium">{person.position}</p>
