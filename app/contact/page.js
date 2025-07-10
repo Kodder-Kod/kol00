@@ -257,7 +257,7 @@ const Contact = () => {
                             <input
                                 type="text"
                                 name="name"
-                                placeholder="Enter Name"
+                                placeholder="Enter Name(Optional)"
                                 value={formData.name}
                                 onChange={handleChange}
                                 required
@@ -267,7 +267,7 @@ const Contact = () => {
                             <input
                                 type="email"
                                 name="email"
-                                placeholder="Email"
+                                placeholder="Email(Optional)"
                                 value={formData.email}
                                 onChange={handleChange}
                                 required
@@ -280,7 +280,7 @@ const Contact = () => {
                                 <input
                                     type="text"
                                     name="mobile"
-                                    placeholder="Enter Mobile No."
+                                    placeholder="Enter Mobile No. (Optional)"
                                     value={formData.mobile}
                                     onChange={handleChange}
                                     required

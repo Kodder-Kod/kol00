@@ -58,7 +58,7 @@ const Board = () => {
 
                 <div className="absolute inset-0 h-[60%] w-full">
                     <Image
-                        src="/hero/board_wall.JPG"
+                        src="/hero/board_wall.jpg"
                         alt="board"
                         width={1920}
                         height={1080}

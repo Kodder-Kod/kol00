@@ -212,11 +212,8 @@ const Navbar = () => {
             <a href="/contact" className="flex items-center gap-2 py-2 hover:bg-gray-300 rounded">
               <FaEnvelope /> Contact Us
             </a>
-          </div>
-
-
+          </div>  
         )}
-
 
       </div>
     </nav>
