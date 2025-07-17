@@ -66,15 +66,14 @@ const Contact = () => {
 
 
     const [formData, setFormData] = useState({
-        enquiryType: "Enquiry",
         name: "",
         email: "",
         mobile: "",
-        remark: "",
-        hospital: "",      // Added for Compliments, Complaints, and Others
-        department: "",    // Added for Complaints
-        subject: ""        // Added for Others
+        hospital: "",
+        department: "",
+        remark: "" // this will hold the main message / description
     });
+
 
 
     const handleChange = (e) => {
@@ -86,21 +85,7 @@ const Contact = () => {
         }));
     };
 
-
-    const handleTabChange = (tab) => {
-
-        setFormData((prevData) => ({
-            ...prevData,
-            enquiryType: tab,
-            hospital: tab === "Compliments" || tab === "Complaints" || tab === "Others" ? prevData.hospital : "",
-            department: tab === "Complaints" ? prevData.department : "",
-            subject: tab === "Others" ? prevData.subject : "",
-        }));
-    };
-
-
     const handleSubmit = async () => {
-
         try {
             const response = await fetch("/api/contact", {
                 method: "POST",
@@ -115,22 +100,17 @@ const Contact = () => {
             if (response.ok) {
                 addContactsuccessFun();
 
-
-                // Optionally reset the form
+                // Reset the form
                 setFormData({
-                    enquiryType: "Enquiry",
-                    enquiryCategory: "",
                     name: "",
                     email: "",
                     mobile: "",
-                    remark: "",
                     hospital: "",
                     department: "",
-                    subject: ""
+                    remark: ""
                 });
             } else {
                 addContactFailFun();
-
             }
         } catch (error) {
             addContactFailFun();
@@ -215,7 +195,7 @@ const Contact = () => {
                         ">
 
                         {/* Wording */}
-                        <div className="absolute top-1/4 left-10 text-white max-w-sm">
+                        <div className="absolute top-1/4 left-10 text-white max-w-xs">
                             <h1 className="text-2xl  md:text-3xl font-bold text-white  leading-relaxed">Get in Touch</h1>
                             <p className="text-md mt-2 text-white leading-relaxed    ">
                                 We’re here to help! Contact Sabatia Eye Hospital with any questions , Enquiry , Compliments and even Complaints — we’ll get back to you shortly. Our team is always ready to assist you with care and professionalism.
@@ -231,50 +211,32 @@ const Contact = () => {
                             mx-auto 
                             ">
                         <p className="text-black text-md mb-6">
-                            If you have any queries, feel free to reach out to us.
+                            Stay informed — reach out with any concerns or feedback.
                         </p>
-
-                        {/* Tabs */}
-                        <div className="flex flex-wrap gap-3 mb-6">
-                            {["Enquiry", "Compliments", "Complaints", "Others"].map((tab) => (
-                                <button
-                                    key={tab}
-                                    className={`leading-relaxed px-4 sm:px-3 py-2 sm:py-3 rounded-lg text-sm sm:text-md transition-colors duration-200 ${formData.enquiryType === tab ? "bg-[#0b58a5] text-white" : "bg-gray-200"
-                                        }`}
-                                    onClick={() => { setActiveTab(tab), handleTabChange(tab) }}
-                                >
-                                    {tab}
-                                </button>
-                            ))}
-                        </div>
-
 
                         {/* Form */}
                         <div className="grid grid-cols-1 md:grid-cols-2 sm:gap-6 gap-3 text-md">
-                            {/* Show Enquiry Type Only for "Enquiry" */}
-
-                            {/* Name & Email - Common for all */}
+                            {/* Name */}
                             <input
                                 type="text"
                                 name="name"
-                                placeholder="Enter Name(Optional)"
+                                placeholder="Enter Name (Optional)"
                                 value={formData.name}
                                 onChange={handleChange}
-                                required
-                                className="border p-4  rounded-xl w-full text-md"
+                                className="border p-4 rounded-xl w-full text-md"
                             />
 
+                            {/* Email */}
                             <input
                                 type="email"
                                 name="email"
-                                placeholder="Email(Optional)"
+                                placeholder="Email (Optional)"
                                 value={formData.email}
                                 onChange={handleChange}
-                                required
-                                className="border p-4  rounded-xl w-full text-md"
+                                className="border p-4 rounded-xl w-full text-md"
                             />
 
-                            {/* Mobile - Common for all */}
+                            {/* Mobile */}
                             <div className="flex items-center border p-4 rounded-xl w-full text-md">
                                 <span className="mr-3">🇰🇪 +254</span>
                                 <input
@@ -283,74 +245,51 @@ const Contact = () => {
                                     placeholder="Enter Mobile No. (Optional)"
                                     value={formData.mobile}
                                     onChange={handleChange}
-                                    required
                                     className="flex-1 outline-none rounded-xl"
                                 />
                             </div>
 
-                            {formData.enquiryType === "Enquiry" && (
-                                <select
-                                    name="enquiryCategory" // NEW NAME
-                                    value={formData.enquiryCategory}
-                                    onChange={handleChange}
-                                    className="border p-4 rounded-xl w-full text-md"
-                                >
-                                    <option value="">Select Enquiry Type</option>
-                                    <option value="General">General</option>
-                                    <option value="Medical">Medical</option>
-                                </select>
-                            )}
 
 
+                            {/* Hospital Selection */}
+                            <select
+                                name="hospital"
+                                value={formData.hospital}
+                                onChange={handleChange}
+                                required
+                                className="border p-4 rounded-xl w-full text-md"
+                            >
+                                <option value="">Select Hospital</option>
+                                <option value="Base_hosi">Base Hospital (Sabatia)</option>
+                                <option value="ksm_clinic">Kisumu Clinic</option>
+                                <option value="eld_clinic">Eldoret Clinic</option>
+                            </select>
 
-                            {/* Select Hospital for Compliments & Others */}
-                            {(formData.enquiryType === "Compliments" || formData.enquiryType === "Others" || formData.enquiryType === "Complaints") && (
-                                <select
-                                    name="hospital"
-                                    value={formData.hospital}
-                                    onChange={handleChange}
-                                    className="border p-3  rounded-xl w-full text-md"
-                                >
-                                    <option value="">Select Hospital</option>
-                                    <option value="Base_hosi">Base Hospital</option>
-                                    <option value="ksm_clinic">Kisimu Clinic</option>
-                                    <option value="eld_clinic">Eldoret Clinic</option>
-                                </select>
-                            )}
+                            {/* Department */}
+                            <input
+                                type="text"
+                                name="department"
+                                placeholder="Area of Concern (Department)"
+                                value={formData.department}
+                                onChange={handleChange}
+                                required
+                                className="border p-4 rounded-xl w-full text-md"
+                            />
+                         
 
-                            {/* Area of Concern for Complaints */}
-                            {formData.enquiryType === "Complaints" && (
-                                <input
-                                    type="text"
-                                    name="department"
-                                    placeholder="Area of Concern (Department)"
-                                    value={formData.department}
-                                    onChange={handleChange}
-                                    className="border p-4  rounded-xl w-full text-md"
-                                />
-                            )}
-
-                            {/* Subject for Others */}
-                            {formData.enquiryType === "Others" && (
-                                <input
-                                    type="text"
-                                    name="subject"
-                                    placeholder="Enter Subject"
-                                    value={formData.subject}
-                                    onChange={handleChange}
-                                    className="border p-4  rounded-xl w-full text-md"
-                                />
-                            )}
                         </div>
+
 
                         {/* Remark */}
                         <textarea
                             name="remark"
-                            placeholder="Please enter remark here"
+                            placeholder="Type your message here..."
                             value={formData.remark}
                             onChange={handleChange}
-                            className="border p-4 sm:rounded rounded-xl w-full mt-6 text-md"
-                        ></textarea>
+                            required
+                            rows={3}
+                            className="border p-4  rounded-xl w-full mt-6 text-md"
+                        />
 
                         {/* Submit Button */}
                         <button
@@ -362,8 +301,6 @@ const Contact = () => {
                     </div>
                 </div>
             </div>
-
-
 
             <div className="flex flex-col md:flex-row bg-white rounded-xl overflow-hidden max-w-7xl mx-auto my-8">
                 {/* Left: Details */}

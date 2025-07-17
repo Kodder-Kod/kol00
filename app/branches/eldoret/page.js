@@ -43,13 +43,6 @@ const services = [
         image: "/website/optical_service_2.JPG",
         link: "#",
     },
-    {
-        title: "Eye Health Training",
-        description: "Educating communities and professionals on eye care, prevention, and early detection of eye diseases.",
-        image: "/website/training_2.jpg",
-        link: "#",
-    },
-
 ];
 
 

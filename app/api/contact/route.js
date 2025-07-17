@@ -17,55 +17,49 @@ function sanitizeField(value) {
 }
 
 export async function POST(req) {
-    try {
-        const body = await req.json();
+  try {
+    const body = await req.json();
 
-        const referenceNumber = generateReferenceNumber();
-        const timestamp = new Date().toISOString().slice(0, 19).replace("T", " ");
+    const referenceNumber = generateReferenceNumber();
+    const timestamp = new Date().toISOString().slice(0, 19).replace("T", " ");
 
-        // Sanitize each field
-        const enquiryType = sanitizeField(body.enquiryType);
-        const enquiryCategory = sanitizeField(body.enquiryCategory);
-        const name = sanitizeField(body.name);
-        const email = sanitizeField(body.email);
-        const mobile = sanitizeField(body.mobile);
-        const remark = sanitizeField(body.remark);
-        const hospital = sanitizeField(body.hospital);
-        const department = sanitizeField(body.department);
-        const subject = sanitizeField(body.subject);
+    // Sanitize each field
+    const name = sanitizeField(body.name);
+    const email = sanitizeField(body.email);
+    const mobile = sanitizeField(body.mobile);
+    const remark = sanitizeField(body.remark);
+    const hospital = sanitizeField(body.hospital);
+    const department = sanitizeField(body.department);
 
-        // Database insert
-        const sql = `
-            INSERT INTO contact_forms 
-            (enquiryType, enquiryCategory, name, email, mobile, remark, hospital, department, subject, referenceNumber, createdAt)
-            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-        `;
+    // Database insert (subject, enquiryType, enquiryCategory removed)
+    const sql = `
+      INSERT INTO contact_forms 
+      (name, email, mobile, remark, hospital, department, referenceNumber, createdAt)
+      VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+    `;
 
-        const values = [
-            enquiryType,
-            enquiryCategory,
-            name,
-            email,
-            mobile,
-            remark,
-            hospital,
-            department,
-            subject,
-            referenceNumber,
-            timestamp
-        ];
+    const values = [
+      name,
+      email,
+      mobile,
+      remark,
+      hospital,
+      department,
+      referenceNumber,
+      timestamp
+    ];
 
-        await db.execute(sql, values);
+    await db.execute(sql, values);
 
-        return NextResponse.json(
-            { message: "Form submitted successfully", referenceNumber },
-            { status: 200 }
-        );
-    } catch (error) {
-        console.error("Error in contact form route:", error);
-        return NextResponse.json(
-            { message: "Server error while submitting form" },
-            { status: 500 }
-        );
-    }
+    return NextResponse.json(
+      { message: "Form submitted successfully", referenceNumber },
+      { status: 200 }
+    );
+  } catch (error) {
+    console.error("Error in contact form route:", error);
+    return NextResponse.json(
+      { message: "Server error while submitting form" },
+      { status: 500 }
+    );
+  }
 }
