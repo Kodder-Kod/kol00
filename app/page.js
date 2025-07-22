@@ -5,6 +5,7 @@ import { useState } from "react";
 import Homepage from "./home/page";
 import Navbar from "./componets/navbar/page";
 import About from "./about/page";
+import TawkSetup from "./componets/tawkto/page";
 
 export default function Home() {
   return (
@@ -12,6 +13,7 @@ export default function Home() {
     <div>
 
       <Homepage />
+      <TawkSetup />
 
     </div>
 
