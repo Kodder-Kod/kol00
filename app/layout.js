@@ -28,6 +28,7 @@ export default function RootLayout({ children }) {
 
         {/* ✅ Load Tawk.to script dynamically */}
         <Script
+          id="tawk-to-livechat"
           strategy="afterInteractive"
           dangerouslySetInnerHTML={{
             __html: `
