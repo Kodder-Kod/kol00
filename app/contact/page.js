@@ -12,7 +12,7 @@ const branches = {
         address: '6 km from Chavakali Market, Opp. Sabatia Deputy County Commissioners Office',
         hours: 'Mon - Fri: 8:00 AM - 4:30 PM | Weekends: 8:00 AM - 2:00 PM | Public Holidays : 8:00 AM - 4:30 PM',
         email: 'sabeyehosp@gmail.com, info@sabatiaeyehospital.org',
-        phone: '+254723721316, +254733731013',
+        phone: '+254723721316, ',
         mapUrl:
             'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.8092927091684!2d34.784896975825156!3d0.12188439987692029!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x17800d5bacfe250b%3A0xf90eaaa770b1f022!2sSabatia%20Eye%20Hospital!5e0!3m2!1sen!2ske!4v1746187186962!5m2!1sen!2ske',
 

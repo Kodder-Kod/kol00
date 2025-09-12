@@ -71,6 +71,22 @@ const reports = {
         image: "/website/report_2020.png",
         file: "/pdf/report_2020.pdf",
     },
+    2021: {
+        text: "The 2021 report highlighted the state of eye health in Kenya, noting that eye care service provision remained insufficient to meet rising demand. An estimated 250,000 Kenyans were blind and 750,000 had low vision, with over 80% of blindness being preventable or treatable. Cataract and Trachoma were identified as the leading causes, accounting for more than 62% of cases. The report stressed the challenges of access, awareness, and limited providers, while reinforcing Sabatia Eye Hospital’s role in bridging these gaps through affordable services and outreach.",
+        image: "/website/report_2021.jpg",
+        file: "/pdf/report_2021.pdf"
+    },
+    2023: {
+        text: "The 2023 annual report focused on resilience, expansion, and service consolidation. Sabatia Eye Hospital continued to strengthen its role as a leading referral eye hospital in Western Kenya. The report showcased growth in partnerships, improved clinical service delivery, and expansion of satellite services like Kisumu Clinic. It emphasized efficiency, adoption of new technologies, and building capacity to manage the increasing patient load while maintaining affordability and quality care.",
+        image: "/website/report_2023.jpg",
+        file: "/pdf/report_2023.pdf"
+    },
+    2024: {
+        text: "The 2024 report demonstrated a strong post-COVID recovery and marked improvements in performance. Sabatia Eye Hospital recorded significant growth in patient numbers, surgeries, and outreach activities compared to 2020 and 2021. The report underscored progress in cataract surgeries, paediatric eye care, and low vision rehabilitation. It also highlighted digital transformation, adoption of telemedicine, and stronger collaborations with partners. Staffing levels and infrastructure were expanded, reinforcing Sabatia’s vision of becoming a centre of excellence in eye health in the region.",
+        image: "/website/report_2024.jpg",
+        file: "/pdf/report_2024.pdf"
+    },
+
 };
 
 

@@ -14,38 +14,33 @@ const people = [
     {
         name: "Lion R.P Sembi",
         position: "Chair BFC",
-        image: "/website/bog.JPG",
+        image: "/board/Lions.png",
     },
     {
         name: "Priscilla Muhonja",
         position: "Member",
         image: "/board/Priscilla_Muhonja.jpg",
     },
-
     {
         name: "Florence Mbaya",
         position: "Member",
         image: "/board/Florence_Mbaya.jpg",
     },
     {
-        name: "Wycliffe Were",
+        name: "Were Wycliffe",
         position: "Secretary to the Board",
-        image: "/website/ceo_admin_2.JPG",
+        image: "/website/ceo2.jpg",
     },
     {
         name: "Lion Mehta Ramesh",
         position: "Member",
-        image: "/board/Lion_mehta_ramesh.jpg",
+        image: "/board/ramesh.jpg",
     },
-
-    {
-        name: "Lion C.S Haier",
+     {
+        name: "Ephraim M. Ludeki",
         position: "Member",
-        image: "/board/lion.jpg",
+        image: "/board/Ludeki.png",
     },
-
-
-
 ];
 
 
@@ -104,16 +99,16 @@ const Board = () => {
                             <Image
                                 src={person.image}
                                 alt={person.name}
-                                width={400}
-                                height={400}
-                                className="object-fill"
+                                width={600}
+                                height={600}
+                        className='object-fill'
                             />
-
 
                             <div className="absolute bottom-0 left-0 w-full text-white p-4 bg-gradient-to-t from-black to-transparent">
                                 <h3 className="text-lg md:text-xl font-bold">{person.name}</h3>
                                 <p className="text-md font-medium">{person.position}</p>
                             </div>
+
                         </motion.div>
 
                     ))}

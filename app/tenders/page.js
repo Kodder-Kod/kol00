@@ -9,41 +9,42 @@ const Tenders = () => {
 
     const tenders = [
         {
-            date: "2025-03-13",
-            title: "Tender Ad - 1. IP-CCTV 2. Transformer Oil 3. Renovation Hamza 4. Cable 5. Cylindrical Tank 6. SCADA 7. Laptops 8. IP Phones",
-            deadline: "2025-03-20",
+            date: "2025-02-10",
+            title: "Supply and Delivery of Ophthalmic Equipment (Slit Lamps, Autorefractors, Operating Microscopes)",
+            deadline: "2025-12-20",
             status: "Open",
-            downloadLink: "#",
+            downloadLink: "/docs/tender_ophthalmic_equipment.pdf",
         },
         {
-            date: "2025-03-13",
-            title: "Invitation to Attend Supplier Conference - Youth Women PWD",
-            deadline: "2025-03-18",
+            date: "2025-01-28",
+            title: "Provision of Comprehensive Medical Insurance Cover for Staff (2025/2026)",
+            deadline: "2025-12-15",
+            status: "Open",
+            downloadLink: "/docs/tender_medical_insurance.pdf",
+        },
+        {
+            date: "2025-01-15",
+            title: "Tender for Renovation of Outpatient Eye Clinic and Installation of Patient Waiting Shades",
+            deadline: "2025-01-30",
             status: "Closed",
-            downloadLink: "#",
+            downloadLink: "/docs/tender_clinic_renovation.pdf",
         },
         {
-            date: "2025-03-04",
-            title: "Tender Ad - 1. MCB Boxes 2. Power Txs 3. Tools Equip & Instrum for O&M 4. CORS Project",
-            deadline: "2025-03-10",
-            status: "Open",
-            downloadLink: "#",
-        },
-        {
-            date: "2025-03-03",
-            title: "Procurement Of Automotive Fuel & Lubricants For Mandera And Elwak Depots For A Period Of Three Years",
-            deadline: "2025-03-15",
+            date: "2024-12-05",
+            title: "Supply and Delivery of Eye Drugs & Consumables (Intraocular Lenses, Eye Drops, Surgical Sutures)",
+            deadline: "2024-12-20",
             status: "Closed",
-            downloadLink: "#",
+            downloadLink: "/docs/tender_eye_drugs.pdf",
         },
         {
-            date: "2025-02-25",
-            title: "Tender Ad - 1. Utility Poles 2. Transportation 3. 3rd Party Garages 4. Tx Repair Sheds 5. Test Equip",
-            deadline: "2025-03-05",
-            status: "Open",
-            downloadLink: "#",
+            date: "2024-11-18",
+            title: "Procurement of ICT Infrastructure (Hospital Management System Upgrade, Biometric Attendance, Networking)",
+            deadline: "2024-12-05",
+            status: "Closed",
+            downloadLink: "/docs/tender_hms_upgrade.pdf",
         },
     ];
+
 
     const [searchQuery, setSearchQuery] = useState("");
     const [currentPage, setCurrentPage] = useState(1);

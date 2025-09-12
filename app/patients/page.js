@@ -17,7 +17,8 @@ const customers = [
     { name: "Liaison", logo: "/insurance/liason.jpg" },
     { name: "Resolution", logo: "/insurance/resolution.png" },
     { name: "UAP", logo: "/insurance/uap.png" },
-    { name: "AON", logo: "/insurance/aon.png" },
+    { name: "Minet", logo: "/insurance/minet.png" },
+     { name: "Madison", logo: "/insurance/madison.png" },
 ];
 
 
@@ -30,7 +31,7 @@ const branches = [
         { day: "Public Holidays ", time: "Closed" },
         ],
         contact: {
-            phone: ["0707650804"],
+            phone: ["+254707650804"],
             email: ["eldoret@sabatiaeyehospital.org"],
         },
     },
@@ -42,7 +43,7 @@ const branches = [
             { day: "Public Holidays ", time: "8:00 AM - 4:30 PM" },
         ],
         contact: {
-            phone: ["+254723721316", "+254733731013"],
+            phone: ["+254723721316"],
             email: ["sabeyehosp@gmail.com", "info@sabatiaeyehospital.org"],
         },
     },
@@ -54,7 +55,7 @@ const branches = [
             { day: "Public Holidays", time: "Closed" },
         ],
         contact: {
-            phone: ["0776169926"],
+            phone: ["+254776169926"],
             email: ["sabatia.kisumu@sabatiaeyehospital.org"],
         },
     },

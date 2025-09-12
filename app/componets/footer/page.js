@@ -155,7 +155,7 @@ const Footer = () => {
                   {/* Base Hospital contact information */}
                   <div className="p-4 rounded-md border border-gray-200 ">
                     <h4 className="text-md">Base Hospital</h4>
-                    <p>Phone: +254 723 721 316 / +254 733 731 013</p>
+                    <p>Phone: +254 723 721 316 </p>
                     <p>Email: sabeyehosp@gmail.com, info@sabatiaeyehospital.org</p>
                   </div>
                   {/* Kisumu Clinic contact information */}

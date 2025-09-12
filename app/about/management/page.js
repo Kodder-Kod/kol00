@@ -8,29 +8,29 @@ import { motion, useAnimation, useInView } from "framer-motion";
 
 const people = [
     {
-        name: "Wycliffe Were",
+        name: "Were Wycliffe",
         position: "CEO, Chief Excutive Officer",
-        image: "/website/ceo_admin_2.JPG",
+        image: "/website/ceo2.jpg",
     },
     {
         name: "Julius Savala",
         position: "Finance  & Admin ",
-        image: "/website/finance_admin.JPG"
+        image: "/website/finance_manager.jpg"
     },
     {
         name: "Dr. Kitsao Gona ",
         position: "Medical Director",
-        image: "/website/doc_admin.JPG"
+        image: "/website/doc_admin1.jpg"
     },
     {
         name: "Ebby Adekhera",
         position: "Nurse Officer-in-Charge",
-        image: "/website/nurse_admin.JPG"
+        image: "/website/nurse_admin1.jpg"
     },
     {
         name: "Annette Mwangale",
         position: "Human Resource Officer",
-        image: "/website/hr.JPG"
+        image: "/website/hr3.png"
     },
 ];
 

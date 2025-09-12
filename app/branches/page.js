@@ -20,8 +20,6 @@ const Branches = () => {
                         loading="lazy"
                         className="w-full h-full object-cover object-[center_20%]"
                     />
-
-    
                    
                 </div>
                 <div className='h-full' >
@@ -203,7 +201,7 @@ const Branches = () => {
 
 
                             <p className="text-black mb-4 leading-relaxed">
-                                The Eldoret Clinic, located at  <span className="font-semibold"> Sagaas Plaza 4th Floor </span>, was officially opened on 29th July 2021 to enhance eye care services in  <span className="font-semibold"> Uasin Gishu County</span> and its surroundings. Strategically positioned  <span className="font-semibold"> opposite the Regional Blood Transfusion Centre </span>, the clinic offers affordable, high-quality eye care. Our dedicated staff ensure that patients receive expert consultations, diagnostics, and treatment closer to home.
+                                The Eldoret Clinic, located at  <span className="font-semibold">  Sagaas Center 4th Floor </span>, was officially opened on 29th July 2021 to enhance eye care services in  <span className="font-semibold"> Uasin Gishu County</span> and its surroundings. Strategically positioned  <span className="font-semibold"> opposite the Regional Blood Transfusion Centre </span>, the clinic offers affordable, high-quality eye care. Our dedicated staff ensure that patients receive expert consultations, diagnostics, and treatment closer to home.
                             </p>
                             <a
                                 href="/branches/eldoret"

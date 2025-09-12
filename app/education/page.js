@@ -46,7 +46,7 @@ const Education = () => {
 
             <div className="bg-white h-auto p-6">
                 <div className="w-full sm:max-w-[90%] m-auto  bg-white rounded-lg sm:p-8">
-                    <h2 className="text-2xl sm:text-3xl   text-center  font-bold text-blue-900 mb-10 text-center">Bachelor of Science in Comprehensive Ophthalmology And Cataract Surgery</h2>
+                    <h2 className="text-2xl sm:text-3xl   text-center  font-bold text-blue-900 mb-10 text-center">B.Sc. Comprehensive Ophthalmology and Cataract Surgery (B.Sc. COCS)</h2>
                     <div className="grid md:grid-cols-2 gap-5 md:gap-10 lg:gap-16 items-center ">
 
                         <div >

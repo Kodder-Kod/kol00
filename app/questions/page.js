@@ -6,11 +6,11 @@ import Image from 'next/image';
 const faq = [
   {
     question: "What are the visiting hours at Sabatia Eye Hospital?",
-    answer: "Our visiting hours are morning hours from 8:00 AM to 9:00 AM Lunch hours from 1:00 PM to 2:00 PM evening 5:00 PM to 6:00 PM  , Monday to Saturday. We recommend arriving early for consultations, as certain procedures may take longer."
+    answer: "Our visiting hours are morning hours from 6:00 AM to 7:00 AM Lunch hours from 1:00 PM to 2:00 PM evening 5:00 PM to 6:00 PM  , Monday to Saturday. We recommend arriving early for consultations, as certain procedures may take longer."
   },
   {
     question: "How do I book an appointment?",
-    answer: "Appointments can be booked via our website, by calling our reception desk at (+254) 723 721 316 / +254 733 731 013 , or in person at the hospital. We also offer online consultations for some services."
+    answer: "Appointments can be booked via our website, by calling our reception desk at +254 723 721 316 for Base Hospital(Sabatia), for Kisumu clinic call +254 776 169 926 and Eldoret clinic call +254 707 650 804, or in person at the hospital. We also offer online consultations for some services."
   },
   {
     question: "What documents do I need for an eye consultation?",
@@ -34,7 +34,7 @@ const faq = [
   },
   {
     question: "What should I do if I have an eye emergency?",
-    answer: "In case of an eye emergency, please visit our emergency department immediately. We are equipped to handle injuries, sudden vision loss, infections, and other urgent conditions. You can also call our emergency hotline at (+254) 723 721 316 / (+254) 733 731 013 for guidance."
+    answer: "In case of an eye emergency, please visit our emergency department immediately. We are equipped to handle injuries, sudden vision loss, infections, and other urgent conditions. You can also call our emergency hotline at +254 723 721 316 , Kisumu clinic call +254 776 169 926 and Eldoret clinic call +254 707 650 804 for guidance."
   },
   {
     question: "Do I need a referral to see a specialist?",
@@ -50,7 +50,7 @@ const faq = [
   },
   {
     question: "How much do eye consultations cost?",
-    answer: "Consultation fees vary depending on the type of service required. A general eye consultation typically costs ksh 750/= in Base Hospital (Sabatia) , ksh 800/= in Kisumu and Eldoret clinics and ksh 1500/= for a specialst. We also offer packages for routine eye exams and specialized consultations. For exact pricing, please contact our reception desk."
+    answer: "Consultation fees vary depending on the type of service required. A general eye consultation typically costs ksh 750/= in Base Hospital (Sabatia) , ksh 800/= in Kisumu and Eldoret clinics. We also offer packages for routine eye exams and specialized consultations. For exact pricing, please contact our reception desk."
   },
   {
     question: "What is the wait time for an appointment?",

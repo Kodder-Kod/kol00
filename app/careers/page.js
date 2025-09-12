@@ -292,13 +292,13 @@ const Career = () => {
                             <div className="p-8 bg-white flex flex-col justify-center">
                                 <h2 className="sm:text-2xl text-xl font-bold text-gray-800">How to Apply</h2>
                                 <p className="mt-4 text-gray-600 text-md">Send your cover letter and CV to:</p>
-                                <p className="mt-2 text-blue-600 font-semibold text-md">jobs@company.com</p>
+                                <p className="mt-2 text-blue-600 font-semibold text-md">hr@sabatiaeyehospital.org</p>
 
                                 <p className="mt-6 text-gray-600 text-md">Make sure to include:</p>
                                 <ul className="mt-2 list-disc list-inside text-gray-600 space-y-1 text-md">
                                     <li>Your updated CV.</li>
                                     <li>A cover letter explaining why you’re a great fit.</li>
-                                    <li>Links to past projects (if available).</li>
+                                    <li>Portfolio or samples of previous projects (if available).</li>
                                 </ul>
 
 
