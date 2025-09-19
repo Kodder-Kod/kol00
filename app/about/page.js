@@ -322,7 +322,8 @@ const About = () => {
                                 The day-to-day operations of the hospital are managed by the <span className="font-semibold">Hospital Management Committee (HMC)</span>, led by the Chief Executive Officer. The HMC consists of the Chairman, Chief Executive Officer, Medical Director, Head of Finance and Administration, and Head of Nursing Services.
                             </p>
                             <p className="text-black text-md leading-relaxed">
-                                The hospital has <span className="font-semibold">two resident ophthalmologists</span>, <span className="font-semibold">three OCO/cataract surgeons</span>, <span className="font-semibold">twelve nurses</span>, and dedicated administration staff working towards its mission. Additionally, the hospital is supported by <span className="font-semibold">four visiting consultant ophthalmologists</span>. Annually, the staff attends to approximately <span className="font-semibold">35,000 – 40,000 patients</span>.
+                              
+                                Additionally, the hospital is supported by <span className="font-semibold">various ophthalmologists</span>. Annually, the staff attends to approximately <span className="font-semibold">35,000 – 40,000 patients</span>.
                             </p>
                         </motion.div>
                     </div>

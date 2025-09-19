@@ -13,7 +13,7 @@ const people = [
     },
     {
         name: "Lion R.P Sembi",
-        position: "Chair BFC",
+        position: "Chair Board Finance Committee",
         image: "/board/Lions.png",
     },
     {
@@ -40,6 +40,11 @@ const people = [
         name: "Ephraim M. Ludeki",
         position: "Member",
         image: "/board/Ludeki.png",
+    },
+        {
+        name: "Bernard Eboso",
+        position: "Member",
+        image: "/board/eboso.jpg",
     },
 ];
 

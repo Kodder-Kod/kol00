@@ -264,7 +264,7 @@ const Appointment = () => {
 
                             <label className="block font-medium">Choose Hospital:</label>
                             <select name="hospital" value={formData.hospital} onChange={handleChange} className="w-full p-2 border border-gray-300 rounded-lg" required>
-                                <option value="" disabled>Select hospital</option>
+                                <option value="" disabled>Choose hospital/clinic</option>
                                 <option value="Base Hospital">Base Hospital</option>
                                 <option value="Kisumu Clinic">Kisumu Clinic</option>
                                 <option value="Eldoret Clinic">Eldoret Clinic</option>

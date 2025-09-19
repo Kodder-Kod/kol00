@@ -9,12 +9,12 @@ import { motion, useAnimation, useInView } from "framer-motion";
 const people = [
     {
         name: "Were Wycliffe",
-        position: "CEO, Chief Excutive Officer",
+        position: "Chief Excutive Officer",
         image: "/website/ceo2.jpg",
     },
     {
-        name: "Julius Savala",
-        position: "Finance  & Admin ",
+        name: "Savala Indiazi",
+        position: "Finance and Administration Manager",
         image: "/website/finance_manager.jpg"
     },
     {

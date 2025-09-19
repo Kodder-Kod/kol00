@@ -4,6 +4,8 @@ import Navbar from "@/app/componets/navbar/page";
 import React, { useState } from "react";
 import { TbXboxX } from "react-icons/tb";
 import { TiTick } from "react-icons/ti";
+import { FaXTwitter } from "react-icons/fa6";
+import { FaFacebookF, FaInstagram, FaLinkedinIn, FaYoutube, FaWhatsapp } from "react-icons/fa";
 
 
 const branches = {
@@ -12,7 +14,7 @@ const branches = {
         address: '6 km from Chavakali Market, Opp. Sabatia Deputy County Commissioners Office',
         hours: 'Mon - Fri: 8:00 AM - 4:30 PM | Weekends: 8:00 AM - 2:00 PM | Public Holidays : 8:00 AM - 4:30 PM',
         email: 'sabeyehosp@gmail.com, info@sabatiaeyehospital.org',
-        phone: '+254723721316, ',
+        phone: '+254723721316 ',
         mapUrl:
             'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.8092927091684!2d34.784896975825156!3d0.12188439987692029!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x17800d5bacfe250b%3A0xf90eaaa770b1f022!2sSabatia%20Eye%20Hospital!5e0!3m2!1sen!2ske!4v1746187186962!5m2!1sen!2ske',
 
@@ -23,17 +25,17 @@ const branches = {
         address: 'Milimani, Lodwar Road, next to Nightingale Hospital',
         hours: 'Mon - Fri: 9:00 AM - 5:00 PM | Weekends: 9:00 AM - 1:00 PM | Public Holidays : Closed ',
         email: 'sabatia.kisumu@sabatiaeyehospital.org',
-        phone: '0776169926',
+        phone: '+254776169926',
         mapUrl:
             'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.8113914207015!2d34.75400047582506!3d-0.1067809998921644!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182aa50d1ec1723d%3A0x8dc3815907684564!2sSabatia%20Eye%20Hospital%20Kisumu%20Clinic!5e0!3m2!1sen!2ske!4v1746187090567!5m2!1sen!2ske'
     },
 
     Eldoret: {
         name: 'Sabatia Eye Hospital - Eldoret Clinic',
-        address: 'Sagaas Centre, 4th Floor, Nandi Rd (Off Naivas MTRH RD Opp. AIC Fellowship Church)',
+        address: 'Sagaas Plaza, 4th Floor (Opp. the Regional Blood Transfusion Centre, next to AIC Fellowship)',
         hours: 'Mon - Fri: 9:00 AM - 5:00 PM | Weekends: 9:00 AM - 1:00 PM | Public Holidays : Closed',
         email: 'eldoret@sabatiaeyehospital.org',
-        phone: '0707650804',
+        phone: '+254707650804',
         mapUrl:
             'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.6584991297955!2d35.2769775758252!3d0.512837449482148!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1781017bc7b632d9%3A0xcf29a31094aa3a3a!2sSagaas%20Centre!5e0!3m2!1sen!2ske!4v1746187416846!5m2!1sen!2ske'
     },
@@ -188,18 +190,75 @@ const Contact = () => {
 
                 <div className="relative pt-5 sm:pb-30 pb-10">
                     {/* Blue Area */}
-                    <div className="
-                        bg-[#0b58a5] shadow-lg rounded-3xl sm:p-10 p-3 sm:h-[70vh] h-[40vh]
-                        w-11/12 sm:w-10/12 md:w-9/12 lg:max-w-6xl 
-                        mx-auto relative hidden  sm:block
-                        ">
-
+                    <div
+                        className="
+    bg-[#0b58a5] shadow-lg rounded-3xl sm:p-10 p-3 sm:h-[70vh] h-[60vh]
+    w-11/12 sm:w-10/12 md:w-9/12 lg:max-w-6xl 
+    mx-auto relative block
+  "
+                    >
                         {/* Wording */}
                         <div className="absolute top-1/4 left-10 text-white max-w-xs">
-                            <h1 className="text-2xl  md:text-3xl font-bold text-white  leading-relaxed">Get in Touch</h1>
-                            <p className="text-md mt-2 text-white leading-relaxed    ">
-                                We’re here to help! Contact Sabatia Eye Hospital with any questions , Enquiry , Compliments and even Complaints — we’ll get back to you shortly. Our team is always ready to assist you with care and professionalism.
+                            <h1 className="text-2xl md:text-3xl font-bold text-white leading-relaxed">
+                                Get in Touch
+                            </h1>
+                            <p className="text-md mt-2 text-white leading-relaxed">
+                                We’re here to help! Contact Sabatia Eye Hospital with any questions, enquiries, compliments, or complaints — we’ll get back to you shortly. Our team is always ready to assist you with care and professionalism.
                             </p>
+
+                            {/* Social Media Icons */}
+                            <div className="flex space-x-5 mt-5">
+
+                                <a
+                                    href="https://wa.me/254723721316"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    <FaWhatsapp className="w-6 h-6 text-white hover:text-green-300 transition" />
+                                </a>
+                                <a
+                                    href="https://www.facebook.com/sabatiaeyehospital"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    <FaFacebookF className="w-6 h-6 text-white hover:text-blue-400 transition" />
+                                </a>
+
+                                <a
+                                    href="https://x.com/SabatiaEye"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    <FaXTwitter className="w-6 h-6 text-white hover:text-black transition" />
+                                </a>
+
+                                <a
+                                    href="https://www.instagram.com/sabatiaeyehospital/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    <FaInstagram className="w-6 h-6 text-white hover:text-pink-400 transition" />
+                                </a>
+
+                                <a
+                                    href="https://www.linkedin.com/company/sabatia-eye-hospital/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    <FaLinkedinIn className="w-6 h-6 text-white hover:text-blue-300 transition" />
+                                </a>
+
+                                <a
+                                    href="https://www.youtube.com/@sabatiaeyehospital8524"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    <FaYoutube className="w-6 h-6 text-white hover:text-red-500 transition" />
+                                </a>
+
+
+                            </div>
+
                         </div>
                     </div>
 
@@ -259,7 +318,7 @@ const Contact = () => {
                                 required
                                 className="border p-4 rounded-xl w-full text-md"
                             >
-                                <option value="">Select Hospital</option>
+                                <option value="">Select Hospital / Clinic</option>
                                 <option value="Base_hosi">Base Hospital (Sabatia)</option>
                                 <option value="ksm_clinic">Kisumu Clinic</option>
                                 <option value="eld_clinic">Eldoret Clinic</option>
@@ -275,7 +334,7 @@ const Contact = () => {
                                 required
                                 className="border p-4 rounded-xl w-full text-md"
                             />
-                         
+
 
                         </div>
 

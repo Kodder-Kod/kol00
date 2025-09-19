@@ -46,7 +46,7 @@ export const searchData = [
     url: "/education",
     description: "Access professional development courses, CPD opportunities, clinical internships, and eye health training offered through Sabatia Eye Hospital’s education program. We offer programs for medical professionals, students, and the general public. Our academic initiatives aim to promote continuous learning and excellence in ophthalmology. Whether you're looking for a short-term course or a long-term residency, we provide the resources you need.",
     category: "Academic",
-    tags: ["education,training", "courses", "CPD", "internship", "cataract", "ophthalmology", "residency", "academic", "learning", "fellowship", "attachments", "eye health", "osuc", "jkuat", "mmust", "medical education", "clinical training", "professional development", "medical internships", "fellowships", "learning resources", "career development", "ophthalmic education"],
+    tags: ["education,training", "courses", "CPD", "internship", "cataract", "ophthalmology", "residency", "academic", "learning", "fellowship", "attachments", "eye health", "OSUC", "jkuat", "mmust", "medical education", "clinical training", "professional development", "medical internships", "fellowships", "learning resources", "career development", "ophthalmic education"],
   },
   {
     title: "Get Involved",

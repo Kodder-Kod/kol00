@@ -4,6 +4,7 @@
 import Navbar from "@/app/componets/navbar/page"
 import Image from 'next/image';
 import { motion } from "framer-motion";
+import Link from "next/link";
 
 const Education = () => {
 
@@ -13,12 +14,12 @@ const Education = () => {
                 {/* Background Image */}
                 <div className="absolute inset-0 h-[65%] w-full">
                     <Image
-                        src="/hero/students.JPG"
+                        src="/website/students_00.jpg" 
                         alt="Students"
                         width={1920}
                         height={1080}
                         loading="lazy"
-                        className="w-full h-full object-cover object-[center_20%]"
+                        className="w-full h-full object-cover object-[center_40%]"
                     />
 
                     {/* Gradient Overlay */}
@@ -62,7 +63,21 @@ const Education = () => {
                             className='mt-3 sm:mt-6 md:mt-0  text-black text-md item-center  leading-relaxed w-full'
                         >
                             <p className="text-black mb-4 leading-relaxed ">
-                                Sabatia Eye Hospital has embraced training of Human Resource for Eye Health as one of its Strategic Directions. The hospital has entered into a partnership with <span className="font-semibold">Jomo Kenyatta University of Science and Technology</span> to provide a <span className="font-semibold">Bachelor of Science degree in Clinical Medicine (Comprehensive Ophthalmology and Cataract Surgery)</span>.
+                                Sabatia Eye Hospital has embraced training of Human Resource for Eye Health as one of its Strategic Directions. The hospital partners with
+                                <span> </span>
+                                <span className="font-semibold">
+                                    <a
+                                        href="https://www.jkuat.ac.ke/school/medicine/?page_id=17318"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="text-blue-600 hover:text-blue-800 underline hover:no-underline transition"
+                                    >
+                                        Jomo Kenyatta University of Agriculture and Technology
+                                    </a>
+
+                                </span>
+                                <span> </span>
+                                to provide a <span className="font-semibold">Bachelor of Science degree in Clinical Medicine (Comprehensive Ophthalmology and Cataract Surgery)</span>.
                             </p>
                             <p className="text-black mb-4 leading-relaxed ">
                                 This is an in-service training targeting clinical officers and cataract surgeons. The intake has been impressive, with the first group now in their third year, trimester two.
@@ -95,7 +110,7 @@ const Education = () => {
 
 
             <div className="relative w-full h-auto bg-blue-100 py-8">
-                <div className="absolute inset-0 overflow-hidden">
+                <div className="absolute inset-0 overflow-hidden pointer-events-none">
                     {[
                         // Enhanced Top-left corner (Fading to South-East)
                         { top: 0, left: 0, count: 16, scaleDir: 1, opacityDir: 1 },
@@ -154,9 +169,13 @@ const Education = () => {
                                 <p className="text-black mb-4 leading-relaxed ">
                                     An <span className="font-semibold">ophthalmic skill upgrading training</span> is one strategy the hospital utilizes to reduce the shortage of eye care workers in the country. The uptake of the training has been impressive over the years, as it has not only helped to reduce the gap in human resources but also improved the <span className="font-semibold">quality and accessibility</span> of eye care services in Kenya and other Eastern African countries through prompt and appropriate referrals.
                                 </p>
-                                <p className="text-black mb-4 leading-relaxed ">
-                                    The hospital has trained a total of <span className="font-semibold">408 healthcare workers</span> in ophthalmic skills. Among them, <span className="font-semibold">six were from Rwanda, six from Burundi, three from Malawi, and fourteen from South Sudan</span>. The training is designed to ensure that trainees receive <span className="font-semibold">adequate practical exposure</span> while at the hospital.
+                                <p className="text-black mb-4 leading-relaxed">
+                                    The course has attracted trainees from <span className="font-semibold">Eastern Africa</span>,
+                                    with the hospital training a total of <span className="font-semibold">700 healthcare workers</span>
+                                    in ophthalmic skills. The training is designed to ensure that trainees receive
+                                    <span className="font-semibold"> adequate practical exposure</span> while at the hospital.
                                 </p>
+
                                 <p className="text-black leading-relaxed ">
                                     Upon completion, they receive <span className="font-semibold">basic equipment and support visits</span> from the Ministry of Health and Sabatia for onsite assistance. Our trainees have been performing exceptionally well in managing eye conditions across the country, especially in <span className="font-semibold">arid and marginalized areas</span>, where they have been incorporated into various eye health programs. This is evident from the number of <span className="font-semibold">treated and referred patients</span> submitted by our trainees.
                                 </p>
@@ -203,7 +222,7 @@ const Education = () => {
                                     <li>Refractions and Low Vision</li>
                                     <li>Optical Technicians</li>
                                     <li>Theatre Assistants</li>
-                                    <li>Osuc General</li>
+                                    <li>OSUC General</li>
                                 </ul>
                             </div>
 
@@ -244,7 +263,7 @@ const Education = () => {
                                                 <ul className="list-disc pl-5">
                                                     <li>February</li>
                                                     <li>May</li>
-                                                    <li>September</li>
+                                                    <li>August</li>
                                                 </ul>
                                             </div>
                                         </div>
@@ -253,13 +272,41 @@ const Education = () => {
 
                                         <div className="flex-1 mt-7 sm:mt-0">
                                             <h2 className="text-xl sm:text-2xl font-bold text-white mb-1 sm:mb-4">Application</h2>
+
+                                            {/* Apply Button First */}
+                                            <div className="mb-3">
+                                                <Link href="/osuc">
+                                                    <button
+                                                        type="button"
+                                                        className="bg-white text-[#0b58a5] font-semibold px-5 py-2 rounded-lg shadow-md hover:bg-gray-100 hover:scale-105 transition-transform"
+                                                    >
+                                                        Application Form
+                                                    </button>
+                                                </Link>
+                                            </div>
+
+
+                                            {/* OR Separator */}
+                                            <div className="flex items-center my-3">
+                                                <div className="flex-grow border-t border-gray-400"></div>
+                                                <span className="mx-2 text-gray-200 text-sm">OR</span>
+                                                <div className="flex-grow border-t border-gray-400"></div>
+                                            </div>
+
+                                            {/* Email Option */}
                                             <p className="text-white">
-                                                Application can be made to <br />
-                                                <a href="mailto:training@sabatiaeyehospital.org" className="text-white font-medium">
+                                                Send your application to <br />
+                                                <a
+                                                    href="mailto:training@sabatiaeyehospital.org"
+                                                    className="text-white font-medium underline hover:text-blue-300 transition"
+                                                >
                                                     training@sabatiaeyehospital.org
                                                 </a>
                                             </p>
                                         </div>
+
+
+
                                     </div>
                                 </div>
 
@@ -268,6 +315,8 @@ const Education = () => {
                     </motion.div>
 
                 </div>
+
+
             </div>
 
 

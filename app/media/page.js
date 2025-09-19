@@ -25,7 +25,7 @@ const news = [
         link: "#",
     },
     {
-        title: "Osuc Learning and Training",
+        title: "OSUC Learning and Training",
         description: "Sabatia Eye Hospital offers Ophthalmic Skills Upgrading Course (OSUC), a 12-week program designed to enhance knowledge and practical skills of eye care professionals.",
         image: "/website/osuc_students.JPG",
         link: "#",

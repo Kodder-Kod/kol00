@@ -34,7 +34,7 @@ const slides = [
 
 
   {
-    image: "/website/students_home.JPG",
+    image: "/hero/students1.JPG",
     title: "Empowering the Future of Eye Care",
     text: "Through hands-on training and mentorship, Sabatia Eye Hospital is nurturing a new generation of skilled eye care professionals ready to serve communities across Kenya and beyond."
   },
@@ -61,7 +61,7 @@ const news = [
     link: "#",
   },
   {
-    title: "Osuc Learning and Training",
+    title: "OSUC Learning and Training",
     description: "Sabatia Eye Hospital offers Ophthalmic Skills Upgrading Course (OSUC), a 12-week program designed to enhance knowledge and practical skills of eye care professionals.",
     image: "/website/osuc_students.JPG",
     link: "#",
@@ -93,16 +93,17 @@ const partners = [
   { name: "lion", image: "/partners/lion.png" },
   { name: "fred", image: "/partners/fred.webp" },
   { name: "kmtc", image: "/partners/kmtc.png" },
-  { name: "icons3", image: "/partners/icons3.jpg" },
-  { name: "friends", image: "/partners/friends.png" },
+  { name: "friends", image: "/partners/friends_1.jpg" },
   { name: "hindu", image: "/partners/hindu_2.png" },
   { name: "uon", image: "/partners/uon_2.jpg" },
+  { name: "cbm_global", image: "/partners/cbm_global.png" },
+  { name: "butali", image: "/partners/butali.png" },
 ];
 
 
 const services = [
   { title: "Our Services", description: "Explore the wide range of eye care services .", image: "/website/service_home.JPG", link: "/services", },
-  { title: "Book Appointment", description: "Schedule an appointment with our specialists ", image: "/website/doc_home_3.JPG", link: "/appointment", },
+  { title: "Book Appointment", description: "Schedule an appointment with our specialists ", image: "/website/notebook.jpg", link: "/appointment", },
   { title: "Education & Training", description: "Learn about eye health to protect your vision.", image: "/website/students_hero.JPG", link: "/education", },
   { title: "Get Involved", description: "Join us in our mission to provide better eye care ", image: "/website/people_home.JPG", link: "/involved", },
 ];
@@ -160,7 +161,7 @@ const Homepage = () => {
                 />
 
               </div>
-      
+
 
               {/* Centered Content */}
               <div className="relative h-full flex items-center justify-start px-4 sm:px-10 md:px-20 lg:px-30">
@@ -196,7 +197,7 @@ const Homepage = () => {
           {services.map((service, index) => (
             <motion.a
               href={service.link}
-                   key={index}
+              key={index}
               className="p-6 shadow-md rounded-2xl hover:shadow-lg transition duration-300 border border-gray-200 sm:h-24 md:h-56 lg:h-56 text-left relative flex flex-col hover:scale-105"
               initial="hidden"
               animate={controls}
@@ -218,7 +219,7 @@ const Homepage = () => {
                   width={600}
                   height={600}
                   className="w-full h-full object-cover object-[center_20%] "
-                  style={{borderRadius:"20px"}}
+                  style={{ borderRadius: "20px" }}
 
                 />
                 {/* Optional dark overlay for contrast */}
@@ -295,9 +296,8 @@ const Homepage = () => {
                 We offer a broad range of <span className="font-semibold">specialized eye care services</span> including cataract and squint surgeries, pediatric ophthalmology, low vision therapy, and retinal care. Our modern equipment and highly trained professionals ensure precise and effective treatment.
               </p>
               <p className="text-black leading-relaxed">
-                As a <span className="font-semibold">not-for-profit referral hospital</span>, we provide <span className="font-semibold">affordable, accessible care</span> through mobile outreaches, satellite clinics, and a robust <span className="font-semibold">eye health training program</span> that empowers the next generation of eye care professionals.
+                As a <span className="font-semibold">not-for-profit community based hospital</span>, we provide <span className="font-semibold">affordable, accessible care</span> through mobile outreaches, satellite clinics, and a robust <span className="font-semibold">eye health training program</span> that empowers the next generation of eye care professionals.
               </p>
-
 
             </motion.div>
           </div>
@@ -417,8 +417,8 @@ const Homepage = () => {
 
           <motion.div
             className="hidden sm:flex min-w-full"
-            animate={{ x: ["0%", "-180%"] }} // Move only half the duplicated content
-            transition={{ repeat: Infinity, duration: 30, ease: "linear" }}
+            animate={{ x: ["0%", "-210%"] }} // Move only half the duplicated content
+            transition={{ repeat: Infinity, duration: 35, ease: "linear" }}
           >
             {[...partners, ...partners].map((partner, index) => (
               <Image key={index} src={partner.image} alt={partner.name} width={250} // You can specify the width here

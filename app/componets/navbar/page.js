@@ -104,14 +104,12 @@ const Navbar = () => {
             </a>
             {branchesOpen && (
               <div className="absolute bg-white shadow-md mt-2 rounded-md p-2">
-                  <a href="/branches/about" className="block px-4 py-2 hover:bg-gray-100">
-                  Base Hospital
-                </a>
+               
                 <a href="/branches/kisumu" className="block px-4 py-2 hover:bg-gray-100">
-                  Kisumu
+                  Kisumu 
                 </a>
                 <a href="/branches/eldoret" className="block px-4 py-2 hover:bg-gray-100">
-                  Eldoret
+                  Eldoret 
                 </a>
               </div>
             )}

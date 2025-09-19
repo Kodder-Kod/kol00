@@ -228,9 +228,61 @@ const Services = () => {
                         </div>
                     </div>
                 </motion.div>
-
-
             </div>
+
+            <motion.div
+                initial={{ opacity: 0, y: 50 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: false, amount: 0.2 }}
+                transition={{ duration: 0.7 }}
+                className="max-w-[80%] mx-auto mt-15 bg-white rounded-3xl shadow-lg overflow-hidden"
+            >
+                <div className="grid grid-cols-1 md:grid-cols-2">
+                    {/* Left Side - Content */}
+                    <div className="flex flex-col justify-center p-8 bg-[#0b58a5]">
+                        <h2 className="text-3xl font-bold text-white mb-4">Pharmacy Services</h2>
+                        <p className="text-white mb-6 leading-relaxed">
+                            At Sabatia Eye Hospital, our pharmacy provides a wide range of specialized
+                            <span className="font-semibold"> eye medications</span> to support the treatment and
+                            management of common eye conditions. Our pharmacists work with the clinical team to
+                            ensure every patient gets the right care.
+                        </p>
+
+                        {/* Feature Boxes */}
+                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div className="bg-white shadow-md rounded-xl p-4">
+                                <h3 className="font-bold text-[#0b58a5]">Wide Range</h3>
+                                <p className="text-sm text-black">Artificial tears, glaucoma drugs, antibiotics & more.</p>
+                            </div>
+                            <div className="bg-white shadow-md rounded-xl p-4">
+                                <h3 className="font-semibold text-[#0b58a5]">Over-the-Counter</h3>
+                                <p className="text-sm text-black">Medications for minor eye issues without prescription.</p>
+                            </div>
+                            <div className="bg-white shadow-md rounded-xl p-4">
+                                <h3 className="font-semibold text-[#0b58a5]">Expert Guidance</h3>
+                                <p className="text-sm text-black">Safe use advice from licensed pharmacists.</p>
+                            </div>
+                            <div className="bg-white shadow-md rounded-xl p-4">
+                                <h3 className="font-semibold text-[#0b58a5]">Accessible</h3>
+                                <p className="text-sm text-black">Available in Vihiga, Kisumu & Eldoret branches.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    {/* Right Side - Image */}
+                    <div className="h-full">
+                        <Image
+                            src="/website/pharmacy.jpg"
+                            alt="Pharmacy Services"
+                            width={700}
+                            height={700}
+                            className="object-cover w-full h-full"
+                        />
+                    </div>
+                </div>
+            </motion.div>
+
+
 
             {/* Outreach Program */}
 
@@ -254,7 +306,7 @@ const Services = () => {
 
                         >
                             <Image
-                                src="/website/camp_services.JPG"
+                                src="/website/camp_involved.JPG"
                                 alt="Seh_pic"
                                 width={600}
                                 height={600}
@@ -269,17 +321,15 @@ const Services = () => {
                             className='mt-3 sm:mt-6 md:mt-0  text-black text-md  leading-relaxed w-full'
                         >
                             <p className="text-black mb-4 leading-relaxed">
-                                <span className="font-semibold">Sabatia Eye Hospital</span>, through the support of its partners, has successfully extended its services to patients in marginalized areas via an <span className="font-semibold">elaborate outreach program</span>.
+                                <span className="font-semibold">Sabatia Eye Hospital</span>, through the support of its partners, <span className="font-semibold">is continuously extending</span> its services to patients in marginalized areas through an <span className="font-semibold">elaborate outreach program</span>.
                             </p>
                             <p className="text-black mb-4 leading-relaxed">
-                                This initiative specifically targets communities in the former <span className="font-semibold">Nyanza, Western, and Rift Valley provinces</span>, where eye care services are limited or entirely unavailable. On average, the hospital organizes <span className="font-semibold">20 outreach programs</span> annually to bridge this gap.
+                                Our reach <span className="font-semibold">is extending across 17 counties</span>, including the <span className="font-semibold">North Rift, Western Kenya, and the Lake Basin</span>. Through strategic partnerships and diverse collaborative arrangements, we <span className="font-semibold">are conducting extensive outreach campaigns</span> to provide essential eye care services. On average, the hospital <span className="font-semibold">is targeting 20 outreaches annually</span>; however, this <span className="font-semibold">is dependent on the availability of funding</span>.
                             </p>
-
                         </motion.div>
                     </div>
                 </motion.div>
             </div>
-
         </div>
     )
 }

@@ -30,7 +30,7 @@ const Footer = () => {
 
           className="hover:text-white"
         >
-          Eldoret Clinic: Sagaas Centre, 4th Floor, Nandi Rd (Off Naivas MTRH RD Opp. AIC Fellowship Church)
+         Eldoret Clinic: Sagaas Center, 4th Floor (Opp. the Regional Blood Transfusion Centre, next to AIC Fellowship)
         </a>,
       ],
     },

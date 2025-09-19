@@ -55,7 +55,7 @@ const Involved = () => {
                     <div className="grid md:grid-cols-2 gap-5 md:gap-10 lg:gap-16 items-center">
                         <div>
                             <Image
-                                src="/website/camp_involved.JPG"
+                                src="/website/camp_services.JPG"
                                 alt="Seh_pic"
                                 width={600}
                                 height={600}
@@ -162,17 +162,25 @@ const Involved = () => {
                                 initial={{ opacity: 0, x: -30 }}
                                 whileInView={{ opacity: 1, x: 0 }}
                                 transition={{ duration: 0.6, delay: 0.3 }}
-                                className="bg-[#0b58a5] shadow-md rounded-2xl  p-6">
+                                className="bg-[#0b58a5] shadow-md rounded-2xl p-6"
+                            >
                                 <h3 className="text-xl sm:text-2xl font-bold text-white mb-2 text-center">Donate</h3>
                                 <p className="text-white leading-relaxed text-md">
-                                    Make a Difference: The most direct and immediate way to help is by donating money or providing material support. You can contribute to Sabatia Eye Hospital through any of the following methods:
+                                    Make a Difference: The most direct and immediate way to help is by donating money or providing material support. You can contribute to Sabatia Eye Hospital through any of the following ways:
                                 </p>
-                                <ul className="list-inside list-disc text-md pl-5 mt-3  marker:text-white">
-                                    <li><span className="font-medium text-blue-200">Mobile Money Transfer</span></li>
-                                    <li><span className="font-medium text-blue-200">Credit Card</span></li>
-                                    <li><span className="font-medium text-blue-200">Contacting our offices directly</span></li>
+
+                                <h4 className="text-lg sm:text-xl font-semibold text-white mt-4">
+                                    Ways to Give
+                                </h4>
+                                <ul className="list-inside list-disc text-md pl-5 mt-3 marker:text-white space-y-2 text-white leading-relaxed">
+                                    <li><span className="font-medium text-blue-200">One-Time Donations</span></li>
+                                    <li><span className="font-medium text-blue-200">Recurring Gifts</span></li>
+                                    <li><span className="font-medium text-blue-200">Corporate Partnerships</span></li>
+                                    <li><span className="font-medium text-blue-200">Fundraising Events</span></li>
                                 </ul>
+
                             </motion.div>
+
 
                         </motion.div>
 

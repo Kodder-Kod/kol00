@@ -6,19 +6,26 @@ import { motion } from "framer-motion";
 
 
 const customers = [
-    { name: "SHA", logo: "/insurance/sha.png" },
+
+    { name: "Medical Administration", logo: "/insurance/maki.png" },
     { name: "Britam", logo: "/insurance/britam.webp" },
-    { name: "CIC", logo: "/insurance/cic.png" },
-    { name: "Co-op", logo: "/insurance/coop.webp" },
+    { name: "Minet", logo: "/insurance/minet.jpg" },
+    { name: "APA", logo: "/insurance/apa.png" },
+    { name: "SHA", logo: "/insurance/sha.png" },
+    { name: "First Assurance", logo: "/insurance/first-assurance.jpg" },
     { name: "GA", logo: "/insurance/ga.png" },
+    { name: "Co-op", logo: "/insurance/coop.webp" },
+    { name: "AAR", logo: "/insurance/aar.png" },
+    { name: "Heritage", logo: "/insurance/heritage.jpg" },
     { name: "Jubilee", logo: "/insurance/jubilee.png" },
-    { name: "KDF", logo: "/insurance/kdf.jpeg" },
+    { name: "Defmis", logo: "/insurance/defmis.png" },
     { name: "KCB", logo: "/insurance/kcb.jpg" },
     { name: "Liaison", logo: "/insurance/liason.jpg" },
     { name: "Resolution", logo: "/insurance/resolution.png" },
+    { name: "CIC", logo: "/insurance/cic.png" },
     { name: "UAP", logo: "/insurance/uap.png" },
-    { name: "Minet", logo: "/insurance/minet.png" },
-     { name: "Madison", logo: "/insurance/madison.png" },
+    { name: "Old Mutual", logo: "/insurance/old_mutual.png" },
+    { name: "Madison", logo: "/insurance/madison.png" },
 ];
 
 
@@ -115,7 +122,7 @@ const Patients = () => {
 
             <div className="bg-white h-auto p-6">
                 <div className="w-full sm:max-w-[90%] m-auto  bg-white rounded-lg sm:p-8">
-                    <h2 className="text-2xl sm:text-3xl   text-center font-bold text-blue-900 mb-6">Instruction for patients</h2>
+                    <h2 className="text-2xl sm:text-3xl   text-center font-bold text-blue-900 mb-6">Instruction for Patients</h2>
                     <div className="grid md:grid-cols-2 gap-5 md:gap-10 lg:gap-16 items-center ">
 
                         <div>
@@ -133,7 +140,7 @@ const Patients = () => {
                         >
 
                             <p className="text-black  font-medium mb-4">
-                                📌 <span className="font-bold">Referral Process:</span> Patients referred to Sabatia Eye Hospital must bring recent medical reports along with a referral letter. After registration, they will be directed to the appropriate specialty clinic.
+                                📌 <span className="font-bold">Referral Process:</span> Patients referred to Sabatia Eye Hospital are encouraged to bring recent medical reports along with a referral letter. After registration, they will be directed to the appropriate specialty clinic.
                             </p>
                             <p className="text-black  font-medium mb-4">
                                 📌 <span className="font-bold">Returning Patients:</span> Always carry your patient card for every visit.
@@ -187,95 +194,157 @@ const Patients = () => {
                 </div>
 
                 {/* Accessing Services*/}
+                <div className="relative text-white max-w-4xl mx-auto rounded-3xl shadow-xl overflow-hidden">
+                    {/* Optimized Background Image */}
+                    <div className="absolute inset-0 h-full w-full z-0">
+                        <Image
+                            src="/hero/patients.jpg"
+                            alt="Timeline Background"
+                            fill
+                            quality={75}
+                            priority={false}
+                            className="object-cover object-center"
+                        />
+                        {/* Overlay */}
+                        <div className="absolute inset-0 bg-[#0b58a5]/10 backdrop-brightness-75" />
+                    </div>
 
+                    {/* Content */}
+                    <div className="relative z-10 py-10 px-6">
+                        <motion.div
+                            initial={{ opacity: 0, y: 30 }}
+                            whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: false, amount: 0.2 }}
+                            transition={{ duration: 0.6 }}
+                            className="max-w-3xl mx-auto"
+                        >
+                            <h2 className="text-3xl font-bold text-center mb-8 leading-relaxed tracking-tight">
+                                Process of Accessing Services
+                            </h2>
 
-                <div className='p-5'>
-                    <motion.div
-                        initial={{ opacity: 0, y: 30 }}
-                        whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: false, amount: 0.2 }}
-                        transition={{ duration: 0.6 }}
-                        className='max-w-5xl mx-auto rounded-2xl p-5 sm:p-10 bg-[#0b58a5] text-white shadow-lg'
-                    >
-                        <h2 className="text-2xl sm:text-3xl   text-center  font-bold text-white text-center mb-5">Process of Accessing Services</h2>
-                        <div className="grid md:grid-cols-1 sm:gap-5  gap-1 items-center text-center">
-                            <motion.div
-                                initial={{ opacity: 0, x: -50 }}
-                                whileInView={{ opacity: 1, x: 0 }}
-                                viewport={{ once: false, amount: 0.3 }}
-                                transition={{ duration: 0.6 }}
-                            >
-                                {firstSteps.map((step, index) => (
-                                    <p
-                                        key={index}
-                                        className={`text-white mb-4  text-md sm:text-xl tracking-wide`}
-                                    >
-                                        <span className="font-semibold text-2xl text-blue-100">{index + 1}.</span> {step}
-                                    </p>
-                                ))}
-                            </motion.div>
-                        </div>
-                    </motion.div>
+                            <div className="relative before:absolute before:left-1/2 before:top-0 before:bottom-0 before:w-1 before:bg-white/20">
+                                {firstSteps.map((step, index) => {
+                                    const isLeft = index % 2 === 0;
+
+                                    return (
+                                        <motion.div
+                                            key={index}
+                                            initial={{ opacity: 0, x: isLeft ? -60 : 60 }}
+                                            whileInView={{ opacity: 1, x: 0 }}
+                                            viewport={{ once: false, amount: 0.3 }}
+                                            transition={{ duration: 0.6, delay: index * 0.1 }}
+                                            className={`flex flex-col sm:flex-row items-center ${isLeft ? "sm:flex-row" : "sm:flex-row-reverse"
+                                                } ${index !== firstSteps.length - 1 ? "mb-7" : ""}`}
+                                        >
+                                            {/* Step Number Circle */}
+                                            <div className="relative z-10 w-10 h-10 rounded-full bg-white text-[#0b58a5] font-bold flex items-center justify-center shadow-lg border-2 border-blue-200 ring-4 ring-[#0b58a5]">
+                                                {index + 1}
+                                            </div>
+
+                                            {/* Connector */}
+                                            <div className="hidden sm:block w-1 h-1 bg-white/30 mx-2" />
+
+                                            {/* Card */}
+                                            <div
+                                                className={`w-full sm:w-[60%] mt-2 sm:mt-0 ${isLeft ? "sm:text-left" : "sm:text-right"
+                                                    }`}
+                                            >
+                                                <div className="relative bg-[#0b58a5]/90 backdrop-blur-md border border-white/20 rounded-2xl px-5 py-3 shadow-xl transition duration-300 hover:scale-[1.03] hover:shadow-2xl group">
+                                                    <h4 className="text-white text-sm font-semibold uppercase tracking-wide mb-2">
+                                                        Step {index + 1}
+                                                    </h4>
+                                                    <p className="text-white text-base font-medium leading-relaxed">
+                                                        {step}
+                                                    </p>
+                                                    {/* Decorative Glow Line */}
+                                                    <div
+                                                        className={`absolute -z-1 w-full h-1 bg-gradient-to-r from-blue-400 via-white to-blue-400 blur-sm opacity-30 ${isLeft ? "left-0 bottom-0" : "right-0 bottom-0"
+                                                            }`}
+                                                    />
+                                                </div>
+                                            </div>
+                                        </motion.div>
+                                    );
+                                })}
+                            </div>
+                        </motion.div>
+                    </div>
                 </div>
 
 
             </div>
 
-
-
             {/* health Inssuarance*/}
-
-
-
 
             <div className="flex flex-col items-center py-5 px-6 rounded-xl">
                 <h2 className="sm:text-3xl text-2xl font-bold text-[#0b58a5] pt-10 pb-7">Health Insurance</h2>
 
-                {/* First row: slower movement and proper width */}
+                {/* First row */}
                 <motion.div
-                    className="flex w-[90vw] gap-6 justify-center mt-4 "
+                    className="flex w-[90vw] gap-6 justify-center mt-4"
                     animate={{ x: ["0%", "20%", "0%", "-20%", "0%"] }}
-                    transition={{ repeat: Infinity, duration: 20, ease: "easeInOut" }}
+                    transition={{ repeat: Infinity, duration: 35, ease: "easeInOut" }}
                 >
-                    {customers.slice(0, Math.ceil(customers.length / 2)).map((customer, index) => (
+                    {customers.slice(0, Math.ceil(customers.length / 3)).map((customer, index) => (
                         <div key={index} className="flex flex-col items-center text-center">
                             <Image
                                 src={customer.logo}
                                 alt={customer.name}
-                                width={150} // You can specify the width here
+                                width={150}
                                 height={100}
-                                className="w-auto mx-10 h-14 sm:h-16 md:h-20 transition-transform duration-300 hover:scale-110 "
+                                className="w-auto mx-10 h-14 sm:h-16 md:h-20 transition-transform duration-300 hover:scale-140"
                             />
                             <p className="m-3">{customer.name}</p>
                         </div>
                     ))}
                 </motion.div>
 
-                {/* Second row: slower movement and proper width */}
+                {/* Second row */}
                 <motion.div
-                    className="flex w-[90vw] gap-6 justify-center mt-4 "
+                    className="flex w-[90vw] gap-6 justify-center mt-4"
                     animate={{ x: ["0%", "-20%", "0%", "20%", "0%"] }}
-                    transition={{ repeat: Infinity, duration: 20, ease: "easeInOut" }}
+                    transition={{ repeat: Infinity, duration: 35, ease: "easeInOut" }}
                 >
-                    {customers.slice(Math.ceil(customers.length / 2)).map((customer, index) => (
+                    {customers
+                        .slice(Math.ceil(customers.length / 3), Math.ceil((customers.length * 2) / 3))
+                        .map((customer, index) => (
+                            <div key={index} className="flex flex-col items-center text-center">
+                                <Image
+                                    src={customer.logo}
+                                    alt={customer.name}
+                                    width={150}
+                                    height={100}
+                                    className="w-auto mx-10 h-14 sm:h-16 md:h-20 transition-transform duration-300 hover:scale-140"
+                                />
+                                <p className="m-3">{customer.name}</p>
+                            </div>
+                        ))}
+                </motion.div>
+
+                {/* Third row */}
+                <motion.div
+                    className="flex w-[90vw] gap-6 justify-center mt-4"
+                    animate={{ x: ["0%", "25%", "0%", "-25%", "0%"] }}
+                    transition={{ repeat: Infinity, duration: 35, ease: "easeInOut" }}
+                >
+                    {customers.slice(Math.ceil((customers.length * 2) / 3)).map((customer, index) => (
                         <div key={index} className="flex flex-col items-center text-center">
                             <Image
                                 src={customer.logo}
                                 alt={customer.name}
-                                width={150} // You can specify the width here
+                                width={150}
                                 height={100}
-                                className="w-auto h-14 sm:h-16 md:h-20 lg:h-20 mx-10 transition-transform duration-300 hover:scale-110 "
+                                className="w-auto mx-10 h-14 sm:h-16 md:h-20 transition-transform duration-300 hover:scale-140"
                             />
                             <p className="m-3">{customer.name}</p>
                         </div>
                     ))}
                 </motion.div>
+
             </div>;
 
 
             {/* Working hours */}
-
-
 
             <div className='w-full mx-auto bg-white'>
                 <div className="max-w-6xl mx-auto p-8 bg-white rounded-3xl">

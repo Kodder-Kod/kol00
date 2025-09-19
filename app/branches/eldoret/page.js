@@ -22,7 +22,7 @@ const services = [
     {
         title: "Cataract Surgery",
         description: "Restoring vision through advanced cataract surgery, ensuring clear sight for a better quality of life.",
-        image:"/website/surgery_hero.JPG",
+        image: "/website/surgery_hero.JPG",
         link: "#",
     },
     {
@@ -47,48 +47,48 @@ const services = [
 
 
 const branches = {
-   
+
     Eldoret: {
         name: 'Sabatia Eye Hospital - Eldoret Clinic',
-        address: 'Sagaas Centre, 4th Floor, Nandi Rd (Off Naivas MTRH RD Opp. AIC Fellowship Church)',
+        address: 'Sagaas Plaza, 4th Floor (Opp. the Regional Blood Transfusion Centre, next to AIC Fellowship)',
         hours: 'Mon - Fri: 9:00 AM - 5:00 PM | Weekends: 9:00 AM - 1:00 PM | Public Holidays: Closed',
         email: 'eldoret@sabatiaeyehospital.org',
         phone: '0707650804',
         mapUrl:
-          'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.6584991297955!2d35.2769775758252!3d0.512837449482148!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1781017bc7b632d9%3A0xcf29a31094aa3a3a!2sSagaas%20Centre!5e0!3m2!1sen!2ske!4v1746187416846!5m2!1sen!2ske'
+            'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.6584991297955!2d35.2769775758252!3d0.512837449482148!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1781017bc7b632d9%3A0xcf29a31094aa3a3a!2sSagaas%20Centre!5e0!3m2!1sen!2ske!4v1746187416846!5m2!1sen!2ske'
     },
 
 };
 
 
 const Eldoret = () => {
-       const [activeBranch, setActiveBranch] = useState('Eldoret');
-        const branch = branches[activeBranch];
-    
+    const [activeBranch, setActiveBranch] = useState('Eldoret');
+    const branch = branches[activeBranch];
+
 
     return (
         <div>
             <div className=" h-[60vh] font-sans">
                 {/* Background Image */}
                 <div className="absolute inset-0 h-[65%] w-full">
-  <Image
-    src="/hero/eld_branch.JPG"
-    alt="eld branch"
-    width={1920}
-    height={1080}
-    loading="lazy"
-    className="w-full h-full object-cover object-[center_20%]"
-  />
+                    <Image
+                        src="/hero/eld_branch.JPG"
+                        alt="eld branch"
+                        width={1920}
+                        height={1080}
+                        loading="lazy"
+                        className="w-full h-full object-cover object-[center_20%]"
+                    />
 
-  {/* Optional dark overlay for contrast */}
-  <div
-    className="absolute inset-0 z-0"
-    style={{
-      background: 'linear-gradient(to right, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0) 50%)',
-    }}
-  />
-</div>
- <div className='h-full' >
+                    {/* Optional dark overlay for contrast */}
+                    <div
+                        className="absolute inset-0 z-0"
+                        style={{
+                            background: 'linear-gradient(to right, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0) 50%)',
+                        }}
+                    />
+                </div>
+                <div className='h-full' >
                     {/* Navbar */}
                     <Navbar />
 
@@ -111,14 +111,14 @@ const Eldoret = () => {
                         <div>
                             <Image
                                 src="/website/eld.jpg"
-                                 alt="Seh_pic"
+                                alt="Seh_pic"
                                 width={600}
                                 height={600}
                                 className="rounded-2xl shadow-lg hover:scale-105 transition duration-300 w-[100%] sm:w-[95%] md:max-w-lg lg:max-w-xl mx-auto"
                             />
                         </div>
                         <div
-                         className='mt-3 sm:mt-6 md:mt-0  text-black text-md  leading-relaxed w-full'
+                            className='mt-3 sm:mt-6 md:mt-0  text-black text-md  leading-relaxed w-full'
                         >
                             <p className="text-black leading-relaxed mb-4">
                                 Located at <span className="font-semibold">Sagaas Center, 4th Floor</span>, opposite the <span className="font-semibold"> Regional Blood Transfusion Centre</span> and next to AIC Fellowship, our Eldoret Clinic is easily accessible for eye care services.
