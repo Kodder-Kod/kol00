@@ -14,7 +14,7 @@ const Education = () => {
                 {/* Background Image */}
                 <div className="absolute inset-0 h-[65%] w-full">
                     <Image
-                        src="/website/students_00.jpg" 
+                        src="/website/students_00.JPG" 
                         alt="Students"
                         width={1920}
                         height={1080}
